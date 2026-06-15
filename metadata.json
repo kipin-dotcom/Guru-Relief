@@ -1,0 +1,6 @@
+{
+  "name": "Guru Relief",
+  "description": "Daily teacher absences and relief substitution management system for schools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
